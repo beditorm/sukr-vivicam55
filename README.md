@@ -9,12 +9,11 @@
 
 # SUKR_ViviCam55
 
-**Bring a Vivitar ViviCam 55 back to life on a modern computer.**
-Download its photos and video clips, and use it as a webcam — on macOS and Linux (Windows: photos and clips).
+I didn’t know anyone would read this: you must have found an old ViviCam 55!
 
-The ViviCam 55 is a tiny early-2000s camera (Mars MR97310 chip, USB ID `093a:010f`). Its only driver is for Windows 98, and the usual Linux tool, gphoto2, hangs with it — and makes recent macOS versions crash (kernel panic). SUKR_ViviCam55 is a single Python script that talks to the camera directly and fixes all of that.
+I found mine at a flea market near Paris. I couldn’t use it at first because its drivers were never updated for modern computers. Claude helped me find a way to get the files off the camera, interpret the raw data, and make the process easy for everyone. I’ve chosen to share all the source code and the script for free, to help the few people who will need it. It may also work with other cameras: the chip of this early-2000s camera (Mars MR97310, USB ID `093a:010f`) was used in tons of old toy cameras.
 
-*Vibe-coded by [brucemangeard.com](https://brucemangeard.com)*
+As mentioned, this script was vibe-coded. I’ve personally tested it on macOS, Windows 11 and Ubuntu.
 
 | Menu | Webcam page | A photo from the camera |
 |---|---|---|
