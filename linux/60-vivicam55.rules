@@ -1,0 +1,3 @@
+# Vivitar ViviCam 55 (Mars MR97310, 093a:010f): let normal users talk to the camera.
+# Install:  sudo cp 60-vivicam55.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules
+SUBSYSTEM=="usb", ATTR{idVendor}=="093a", ATTR{idProduct}=="010f", MODE="0666"
