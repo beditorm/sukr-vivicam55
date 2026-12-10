@@ -38,7 +38,7 @@ The ViviCam 55 is a tiny early-2000s camera (Mars MR97310 chip, USB ID `093a:010
 |---|---|---|---|
 | **macOS** (tested on macOS 27, Apple Silicon) | ✅ | ✅ | Talks to USB through IOKit (no libusb: it crashes macOS with this camera). Built-in H.264 encoder. |
 | **Linux** (tested on Ubuntu, live USB) | ✅ | ✅ | Webcam through the kernel driver `gspca_mr97310a` + libv4l2. |
-| **Windows 10/11** | ⚠️ untested | ❌ | Needs the WinUSB driver (Zadig). |
+| **Windows 10/11** (tested on Windows 11) | ✅ | ❌ | Needs the WinUSB driver (Zadig), installed once. |
 | **WSL** | ⚠️ | ❌ | Possible with usbipd-win; webcam not supported. |
 
 ## Installation
@@ -85,7 +85,7 @@ Optional, to use the camera without `sudo` for photos (`SUKR_NO_SUDO=1 python3 S
 sudo cp linux/60-vivicam55.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules
 ```
 
-### Windows 10/11 (photos and clips; untested)
+### Windows 10/11 (photos and clips)
 
 1. Install Python 3 from [python.org](https://www.python.org/downloads/windows/) — tick **"Add Python to PATH"** (or `winget install -e --id Python.Python.3.12`).
 2. In PowerShell, in the script's folder:
